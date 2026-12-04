@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fffaf5;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #2b1d17;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffb347;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #ffb347;
+}
+
+/* Hero section */
+.hero {
+    min-height: 400px;
+    background: linear-gradient(90deg, #2b1d17, #70452e);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #e87500;
+}
+
+/* Food menu */
+.menu-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #4b2c20;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+}
+
+.food-card h3 {
+    color: #4b2c20;
+    margin: 12px 0;
+}
+
+.food-card p {
+    margin-bottom: 12px;
+    color: #666;
+}
+
+.price {
+    color: #e87500;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+.footer {
+    background-color: #2b1d17;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
