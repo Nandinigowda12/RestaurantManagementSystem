@@ -1,126 +1,167 @@
-
-# E-Commerce Website
+# Restaurant Management System
 
 ## Project Overview
 
-This is a PHP-based E-Commerce Web Application designed to provide online shopping functionality for customers and product management features for administrators.
+The Restaurant Management System is a Java-based web application developed to simplify restaurant food ordering and management.
 
-The application allows customers to register, log in, browse products, add products to their shopping cart, and manage their shopping activities. Administrators can manage products through a dedicated admin dashboard.
+The application allows customers to view available food items, register, log in, add food items to their cart, and place orders. It also provides backend functionality to manage food items, categories, users, and customer orders.
 
 ## Technologies Used
 
-- **Frontend:** HTML, CSS
-- **Backend:** PHP
+- **Programming Language:** Java
+- **Backend:** Java Servlets, JSP
 - **Database:** MySQL
-- **Server:** XAMPP
+- **Database Connectivity:** JDBC
+- **Frontend:** HTML5, CSS3, JavaScript
+- **IDE:** Eclipse
+- **Server:** Apache Tomcat 10
+- **Build Tool:** Maven
+- **Password Security:** BCrypt
 
 ## Key Features
 
-### 1. Customer Module
+### 1. User Module
 
 - User Registration
 - User Login and Logout
-- View Available Products
-- Add Products to Cart
-- Update Cart Quantities
-- Remove Products from Cart
-- View Cart Total
+- View Food Menu
+- Browse Food Categories
+- Add Food Items to Cart
+- Update Food Quantities
+- Remove Items from Cart
+- Place Food Orders
 
-### 2. Admin Module
+### 2. Food Management
 
-- Admin Login and Logout
-- Admin Dashboard
-- Add New Products
-- Edit Product Details
-- Delete Products
-- Upload Product Images
-- Manage Products
+- Display Available Food Items
+- View Food Details
+- Display Food Prices
+- Organize Food Items by Categories
+- Retrieve Food Information from MySQL
 
-### 3. Database Management
+### 3. Order Management
 
-The application uses MySQL to store and manage information.
+- Add Food Items to Cart
+- Calculate Order Total
+- Enter Customer Details
+- Submit Customer Orders
+- Store Order Information in Database
+
+### 4. Database Management
+
+The application uses MySQL to store and manage restaurant information.
 
 **Users Table**
-- User ID
-- Username
-- Email
-- Password
-- Role
+- user_id
+- name
+- email
+- password
 
-**Products Table**
-- Product ID
-- Product Name
-- Price
-- Description
-- Image
+**Categories Table**
+- category_id
+- category_name
 
-**Cart Table**
-- Cart ID
-- User ID
-- Product ID
-- Quantity
+**Food Items Table**
+- food_id
+- food_name
+- description
+- price
+- category_id
+- image
+
+**Orders Table**
+- order_id
+- user_id
+- customer_name
+- mobile
+- delivery_address
+
+**Order Items Table**
+- order_item_id
+- order_id
+- food_id
+- quantity
 
 ## Application Workflow
 
-1. Users register using their name, email, and password.
-2. Users log in with their registered credentials.
-3. The homepage displays available products.
-4. Users add products to their shopping cart.
-5. Users can update or remove cart items.
-6. Admins log in to access the dashboard.
-7. Admins can add, update, and delete products.
-8. Product information is stored in the MySQL database.
+1. Users register with their details.
+2. Registered users log in to the application.
+3. The application displays available food items.
+4. Users browse food categories and select food items.
+5. Users add selected items to their shopping cart.
+6. Users update quantities and view the total amount.
+7. Users enter their delivery details.
+8. The application processes the order and stores order information in the database.
 
-## Security Features
+## Project Architecture
 
-- Password hashing using PHP `password_hash()`.
-- Session-based authentication.
-- Separate customer and admin access.
-- Role-based admin authorization.
+The application follows a layered architecture.
+
+- **Model:** Represents food and other application data.
+- **DAO:** Handles database operations using JDBC.
+- **Controller:** Processes HTTP requests using Servlets.
+- **View:** Displays application pages using JSP.
 
 ## Project Structure
 
 ```text
-E-Commerce/
+RestaurantManagementSystem/
 │
-├── admin/
-│   ├── login.php
-│   ├── logout.php
-│   ├── dashboard.php
-│   ├── add_product.php
-│   └── manage_products.php
+├── src/main/java/
+│   └── com/restaurant/
+│       ├── controller/
+│       │   ├── FoodServlet.java
+│       │   ├── LoginServlet.java
+│       │   ├── RegisterServlet.java
+│       │   └── PlaceOrderServlet.java
+│       │
+│       ├── dao/
+│       │   └── FoodDAO.java
+│       │
+│       ├── model/
+│       │   └── Food.java
+│       │
+│       └── util/
+│           └── DBConnection.java
 │
-├── includes/
-│   └── db.php
+├── src/main/webapp/
+│   ├── index.jsp
+│   ├── menu.jsp
+│   ├── login.jsp
+│   ├── register.jsp
+│   └── checkout.jsp
 │
-├── index.php
-├── register.php
-├── login.php
-├── logout.php
-├── cart.php
+├── pom.xml
 └── README.md
 ```
 
 ## Installation and Setup
 
-1. Install XAMPP.
-2. Start Apache and MySQL.
-3. Place the project folder inside `htdocs`.
-4. Create the required MySQL database and tables.
-5. Configure the database connection in `includes/db.php`.
-6. Open your browser and access the project through localhost.
+1. Install JDK 17.
+2. Install Eclipse IDE.
+3. Install Apache Tomcat 10.
+4. Install MySQL and MySQL Workbench.
+5. Create the `restaurant_management` database.
+6. Configure database credentials in `DBConnection.java`.
+7. Import the project into Eclipse as an existing Maven project.
+8. Update Maven dependencies.
+9. Run the application on Apache Tomcat.
 
 ## Learning Outcomes
 
-- Understanding PHP backend development.
-- Connecting PHP applications with MySQL.
-- Implementing CRUD operations.
-- Managing user sessions and authentication.
-- Understanding customer and admin workflows.
+- Understanding Java backend development.
+- Implementing MVC architecture.
+- Developing REST-independent Servlet-based web functionality.
+- Connecting Java applications with MySQL using JDBC.
+- Performing database CRUD operations.
+- Implementing user authentication.
+- Managing HTTP requests and responses.
+- Building dynamic web pages using JSP.
 
 ## Author
 
 **Nandini Koneru**
 
-MCA Graduate | Aspiring Backend Developer
+MCA Graduate | Aspiring Java Backend Developer
 
+**Technologies:** Java | JDBC | Servlets | JSP | MySQL
