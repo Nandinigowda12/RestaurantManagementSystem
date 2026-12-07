@@ -1,0 +1,23 @@
+## Version Control – Git and GitHub
+
+Git is a distributed version control system used to track changes in source code and manage different versions of a project.
+
+In my Restaurant Management System project, Git is used to maintain source code changes and track project development.
+
+### Git Operations
+
+- **Repository Initialization:** Created a local Git repository for the project.
+- **Staging:** Used `git add` to stage modified project files.
+- **Commit:** Used `git commit` to save changes with meaningful messages.
+- **Push:** Used `git push` to upload project changes to GitHub.
+- **Pull:** Used `git pull` to retrieve the latest changes.
+- **Branching:** Used branches to work on separate features.
+- **GitHub:** Used GitHub to host and maintain the project repository.
+
+### Benefits
+
+- Tracks changes in source code.
+- Maintains project history.
+- Helps restore previous versions.
+- Supports collaboration among developers.
+- Organizes project development.
