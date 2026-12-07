@@ -1,0 +1,126 @@
+
+# E-Commerce Website
+
+## Project Overview
+
+This is a PHP-based E-Commerce Web Application designed to provide online shopping functionality for customers and product management features for administrators.
+
+The application allows customers to register, log in, browse products, add products to their shopping cart, and manage their shopping activities. Administrators can manage products through a dedicated admin dashboard.
+
+## Technologies Used
+
+- **Frontend:** HTML, CSS
+- **Backend:** PHP
+- **Database:** MySQL
+- **Server:** XAMPP
+
+## Key Features
+
+### 1. Customer Module
+
+- User Registration
+- User Login and Logout
+- View Available Products
+- Add Products to Cart
+- Update Cart Quantities
+- Remove Products from Cart
+- View Cart Total
+
+### 2. Admin Module
+
+- Admin Login and Logout
+- Admin Dashboard
+- Add New Products
+- Edit Product Details
+- Delete Products
+- Upload Product Images
+- Manage Products
+
+### 3. Database Management
+
+The application uses MySQL to store and manage information.
+
+**Users Table**
+- User ID
+- Username
+- Email
+- Password
+- Role
+
+**Products Table**
+- Product ID
+- Product Name
+- Price
+- Description
+- Image
+
+**Cart Table**
+- Cart ID
+- User ID
+- Product ID
+- Quantity
+
+## Application Workflow
+
+1. Users register using their name, email, and password.
+2. Users log in with their registered credentials.
+3. The homepage displays available products.
+4. Users add products to their shopping cart.
+5. Users can update or remove cart items.
+6. Admins log in to access the dashboard.
+7. Admins can add, update, and delete products.
+8. Product information is stored in the MySQL database.
+
+## Security Features
+
+- Password hashing using PHP `password_hash()`.
+- Session-based authentication.
+- Separate customer and admin access.
+- Role-based admin authorization.
+
+## Project Structure
+
+```text
+E-Commerce/
+│
+├── admin/
+│   ├── login.php
+│   ├── logout.php
+│   ├── dashboard.php
+│   ├── add_product.php
+│   └── manage_products.php
+│
+├── includes/
+│   └── db.php
+│
+├── index.php
+├── register.php
+├── login.php
+├── logout.php
+├── cart.php
+└── README.md
+```
+
+## Installation and Setup
+
+1. Install XAMPP.
+2. Start Apache and MySQL.
+3. Place the project folder inside `htdocs`.
+4. Create the required MySQL database and tables.
+5. Configure the database connection in `includes/db.php`.
+6. Open your browser and access the project through localhost.
+
+## Learning Outcomes
+
+- Understanding PHP backend development.
+- Connecting PHP applications with MySQL.
+- Implementing CRUD operations.
+- Managing user sessions and authentication.
+- Understanding customer and admin workflows.
+
+## Author
+
+**Nandini Koneru**
+
+MCA Graduate | Aspiring Backend Developer
+
